@@ -1,0 +1,17 @@
+print("Welcome to Ayat is calculator 🤩")
+num1 = int(input("Enter the first namber :"))
+num2 = float(input("Enter the second namber :"))
+plus = num1 + num2 
+print(plus)
+Minus = num1 - num2 
+print(Minus)
+Multiply = num1*num2 
+print(Multiply)
+Divide = num1/num2 
+print(Divide)
+Modulus = num1%num2 
+print(Modulus)
+Exponentiation = num1**num2 
+print(Exponentiation)
+Rectangle_area = num1*num2 
+print("Rectangle area is:",Rectangle_area )
