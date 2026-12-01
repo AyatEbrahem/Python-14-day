@@ -1,0 +1,8 @@
+print(4545)
+print(5+7)
+print(9-4)
+print(30/6)
+print(10%3)
+print(type(10))
+print(type(10.66))
+print(type(7+9j))
