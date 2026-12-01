@@ -1,0 +1,11 @@
+Shopping_list = ["Apple","Milk","Bread"]
+print(Shopping_list[0])
+print(Shopping_list[1])
+print(Shopping_list[-1])
+print(len(Shopping_list))
+Shopping_list.append("Banana")
+print(Shopping_list)
+Shopping_list[1] = "lemon"
+print(Shopping_list)
+Shopping_list.sort()
+print(Shopping_list)
